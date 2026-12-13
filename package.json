@@ -17,13 +17,14 @@
     "workspace"
   ],
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.1.7-rc.1 <0.4.0-0"
   },
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
   },
-  "version": "0.1.7",
+  "version": "0.1.8",
   "license": "Apache-2.0",
   "author": "exoticknight",
   "type": "module",
@@ -53,9 +54,10 @@
       "dshReleases": {
         "0.1.7-rc.1": "compatible",
         "0.2.0-rc.2": "compatible",
-        "0.2.2-rc.5": "compatible"
+        "0.2.2-rc.5": "compatible",
+        "0.3.0-rc.1": "compatible"
       },
-      "dsh": ">=0.1.7-rc.1 <0.3.0"
+      "dsh": ">=0.1.7-rc.1 <0.4.0-0"
     },
     "client": {
       "platform": "web",
@@ -73,12 +75,12 @@
     }
   },
   "dependencies": {
-    "@deepseek-ai/dsh-home-paths": "0.2.0-rc.2",
-    "@deepseek-ai/schemastery": "^3.18.3"
+    "@deepseek-ai/dsh-home-paths": "0.3.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.20.0"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh": "0.2.0-rc.2",
-    "@deepseek-ai/cordis-plugin-group": "~1.0.4",
+    "@deepseek-ai/cordis-plugin-group": "~1.2.0",
+    "@deepseek-ai/dsh": "0.3.0-rc.1",
     "execa": "^10.0.1"
   }
 }

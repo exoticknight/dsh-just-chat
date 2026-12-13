@@ -14,7 +14,8 @@ test('Just Chat opens a native conversation when no workspace is selected', asyn
 
   vm.runInNewContext(source, {
     console,
-    fetch: async (_url, options) => {
+    fetch: async (url, options) => {
+      assert.equal(new URL(url, 'https://example.org/dsh/').pathname, '/dsh/api/just-chat/prepare')
       assert.match(JSON.parse(options.body).title, /^Just Chat · \d{2}-\d{2} \d{2}:\d{2}$/)
       return { ok: true, json: async () => ({ path: 'C:\\dsh-home\\just-chat\\sessions\\chat-test' }) }
     },

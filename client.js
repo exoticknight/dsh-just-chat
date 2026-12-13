@@ -117,7 +117,8 @@ window.__ModuleLoader__.load({
           } catch {
             throw new Error(t('settings.invalid'))
           }
-          const response = await fetch('/api/just-chat/prepare', {
+          // Resolve against DSH's Web root, including any --public-url prefix.
+          const response = await fetch('api/just-chat/prepare', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ title }),
